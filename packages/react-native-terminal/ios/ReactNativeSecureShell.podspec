@@ -3,7 +3,7 @@ Pod::Spec.new do |s|
   s.version        = '0.1.0'
   s.summary        = 'Native SSH client for React Native and Expo.'
   s.description    = 'Connections with a staged host-key gate, password and private-key auth, and interactive shells. Bundles libssh2 + mbedTLS.'
-  s.license        = { :type => 'MIT', :file => '../LICENSE' }
+  s.license        = { :type => 'MITNC-1.0', :file => '../LICENSE' }
   s.author         = 'Shenterm'
   s.homepage       = 'https://github.com/shentechnologie/literm'
   s.platforms      = { :ios => '15.1', :tvos => '15.1' }

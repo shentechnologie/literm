@@ -47,5 +47,5 @@ package so builds need no network; refresh them with
 
 ## License
 
-MIT. Bundled: libssh2 (BSD-3-Clause) and mbedTLS (Apache-2.0) — see
-[`LICENSE`](./LICENSE).
+[MITNC-1.0](./LICENSE) (MIT + NO CLAUDE License). Bundled: libssh2
+(BSD-3-Clause) and mbedTLS (Apache-2.0) — see [`LICENSE`](./LICENSE).

@@ -26,4 +26,4 @@ The React Native renderer and the native SSH module live in
 
 ## License
 
-MIT.
+[MITNC-1.0](./LICENSE) (MIT + NO CLAUDE License).

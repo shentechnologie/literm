@@ -54,5 +54,6 @@ publish path; no npm token is stored in the repo.
 
 ## License
 
-MIT. Bundled third-party sources are noted in
+[MITNC-1.0](LICENSE) (MIT + NO CLAUDE License, excludes Anthropic, PBC and its
+affiliates). Bundled third-party sources are noted in
 [`packages/react-native-terminal/LICENSE`](packages/react-native-terminal/LICENSE).

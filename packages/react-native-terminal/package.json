@@ -2,7 +2,7 @@
   "name": "@literm/react-native-terminal",
   "version": "0.1.0-alpha.1",
   "description": "React Native SSH terminal: the native secure-shell module, the Skia terminal view, and the terminal pane (key bar + input).",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "homepage": "https://github.com/shentechnologie/literm/tree/main/packages/react-native-terminal#readme",
   "repository": {
     "type": "git",
